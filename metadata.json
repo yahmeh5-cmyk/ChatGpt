@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Document Chat",
+  "description": "Upload documents, images, or text files and chat with an advanced AI to get insights, summaries, and answers. Powered by Google Gemini.",
+  "requestFramePermissions": []
+}
